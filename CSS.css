@@ -1,0 +1,781 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Page setting */
+.Body{
+    height: 80vh;
+    width: 100%;
+    color: white;
+    background-image: url(backgound2.png);
+    background-size: cover;
+}
+
+@media screen and (min-height:400px){
+
+    .Body{
+        height: 90vh;
+    }
+    
+}
+
+/* Header */
+
+.header{
+    height: 5vh;
+    width: 100%;
+    display: flex;
+    justify-content:space-evenly;
+    gap: 150px;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+.header2{
+    display: none;
+}
+.logo{
+    font-size: 3vh;
+    color: orange;
+    margin-left: 0px;
+    font-weight: bold;
+
+}
+.logo i{
+    color: white;
+}
+
+.menu{
+    display: none;
+    position: absolute;
+    top:40px;
+    right: 0;
+    background: #333;
+    width: 160px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+#menu-toggle{
+    display: none;
+}
+
+.menu a{
+    display: block;
+    padding: 12px 15px;
+    text-decoration: none;
+    border-bottom: 1px solid;
+     color: white;
+}
+
+.icons{
+    font-size: 20px;
+}
+
+.menu a:last-child{
+    border-bottom: none;
+   
+}
+.menu a:hover{
+    background-color: orange;
+    color: black;
+}
+#menu-toggle:checked ~.menu{
+    display: block;
+}
+
+/* Body Styling */
+
+.content{
+    height: 230px;
+    width: 100%;
+    color: white;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+
+#heading{
+    color: orange;
+}
+
+.p-1{
+    width: 250px;
+    margin-top: -10;
+}
+
+.joinButton{
+    height: 35px;
+    width: 120px;
+    margin-top: 10px;
+    background-color:transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 20px white;
+}
+.joinButton:active,
+.joinButton:focus{
+   transform:scale(1.05) translateY(-3px);
+   box-shadow: 0 0 20px orange;
+   background: orange;
+   color: white;
+   /* border: 2px solid red;
+   border-color: red;
+   box-shadow: 0 0 20px red; */
+}
+
+/* Login Form */
+
+.LoginForm{
+    height: 300px;
+    width: 80%;
+    background-color: transparent;
+    margin-left: 10%;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-title{
+    height: 35px;
+    width: 18vh;
+    background-color: rgb(255, 157, 0);
+    color:white;
+    margin: 5px auto;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size:20px;
+    font-weight: bold;
+    border: 2px solid white;
+    margin-top: 10px;
+
+    
+}
+
+input{
+    width: 30vh;
+    background: transparent;
+    color: #fff;;
+    border: none;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    
+    
+}
+
+.login-button{
+    height: 35px;
+    width: 20vh;
+    background-color:transparent;
+    color: white;
+    padding: 2px;
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 5px;
+    font-size:20px;
+    font-weight: bold;
+    box-shadow: 0 0 20px white;
+}
+.login-button:active,
+.login-button:focus{
+   transform:scale(1.05) translateY(-3px);
+   box-shadow: 0 0 20px orange;
+   background: orange;
+   color: white;
+   /* border: 2px solid red;
+   border-color: red;
+   box-shadow: 0 0 20px red; */
+}
+
+.p-1{
+    margin-left: 10%;
+}
+
+.design{
+    color: orange;
+}
+
+.icons{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 5px;
+}
+.text-area{
+    height: 100px;
+    width: 100%;
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (min-width:500px) and (max-width:600px){
+   
+.P-last{
+    margin-left: 20%;
+}
+}
+
+
+/* Tablet Size */
+@media screen and (min-height:1000px){
+        .Body{
+            height: 80vh;
+        }
+    }
+    @media screen and (min-height:1100px) {
+        .Body{
+            height: 60vh;
+        }
+    }
+
+@media screen and (min-width:750px) and (max-width:1000px){
+
+    .Body{
+        height:75vh;
+        width: 100%;
+        background-image: url(backgound2.png);
+        background-size: cover;
+    }
+
+    
+    /* header */
+
+.header{
+    display: none;
+}
+
+.header2{
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.logo{
+    font-size: 3vh;
+    color: orange;
+    margin-left: 0px;
+    font-weight: bolder;
+
+}
+.logo i{
+    color: white;
+}   
+
+.head{
+    text-decoration: none ;
+    color: white;
+}
+
+.int{
+    width: 200px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+    border-right: none;
+    color: white;
+    font-weight: bolder;
+}
+.int1{
+    height: 37.6px; 
+    width: 100px;
+    border: 1px solid white;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-left: none;
+    color:white;
+    background-color: #ec7f09;
+    margin-left: -10%;
+}
+
+    /* Body */
+
+.content{
+    margin-left: 40%;
+}
+.p-1{
+    width: 70%;
+    margin-left: -20%;
+}
+.joinButton{
+    display: none;
+}
+
+/*  Login Form */
+
+.LoginForm{
+    height: 300px;
+    width: 80%;
+    background-color: transparent;
+    margin-left: 10%;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: -100px;
+}
+
+.login-title{
+    width: 50%;
+    background-color: white;
+    color: #ec7f09;
+    margin: 10px auto;
+    padding: 8px;
+    text-align: center;
+    border-radius: 10px;
+    font-size:20px;
+    font-weight: bold;
+    
+}
+
+input{
+    width: 50%;
+    background: transparent;
+    color: #fff;;
+    border: none;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    padding: 10px 0;
+}
+
+.login-button{
+    height: 35px;
+    width: 50%;
+    background-color: rgb(255, 174, 0);
+    color: black;
+    margin-left: 0%;
+    padding: 2px;
+    text-align: center;
+    border-radius: 5px;
+    font-size:20px;
+    font-weight: bold;
+}
+.login-button:active,
+.login-button:focus{
+   transform:scale(1.05) translateY(-3px);
+   box-shadow: 0 0 20px orange;
+   background: orange;
+   color: white;
+}
+
+.P-last{
+    margin-left: 5%;
+}
+
+.design{
+    color: orange;
+}
+
+.icons{
+    width: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 5px;
+    margin-left: 13%;
+}
+
+}
+
+/* Big Tablet size */
+
+    @media screen and (min-width:980px) and (max-width:1200px){
+
+.Body{
+        height: 100vh;
+        width: 100%;
+        background-image: url(backgound2.png);
+        background-size: cover;
+}
+
+
+.header{
+     display: none;
+}
+.header2{
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 15px;
+    
+}
+
+.logo{
+    font-size: 20px;
+    color: orange;
+    margin-left: 0px;
+    font-weight: bolder;
+
+}
+.logo i{
+    color: white;
+}   
+
+.head{
+    text-decoration: none ;
+    color: white;
+}
+
+.int{
+    width: 230px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+    border-right: none;
+    color: white;
+    font-weight: bolder;
+}
+.int1{
+    height: 37.6px; 
+    width: 150px;
+    border: 1px solid white;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-left: none;
+    color:white;
+    background-color: #ec7f09;
+    
+ 
+}
+
+/* Body */
+
+.content{
+    margin-top: 10%;
+    margin-left: 5%;
+    
+}
+
+.heading{
+    font-size: 50px;
+}
+
+#heading{
+    font-size: 50px;
+}
+
+.p-1{
+    width: 40%;
+    margin-left: 0px;
+    
+}
+.joinButton{
+    height: 40px;
+    width: 20%;
+    background: transparent;
+    font-size: 20px;
+    border: 2px solid orange;
+    display: inline-block;
+    transition: 1s ease;
+}
+.joinButton:active,
+.joinButton:focus{
+   transform:scale(1.05) translateY(-3px);
+   box-shadow: 0 0 20px orange;
+   background: orange;
+   color: white;
+}
+
+/* login form */
+
+.LoginForm{
+    height: 300px;
+    width: 80%;
+    background-color: transparent;
+    margin-left: 30%;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: -200px;
+}
+
+.login-title{
+    width: 50%;
+    background-color: white;
+    color: #ec7f09;
+    margin: 10px auto;
+    padding: 8px;
+    text-align: center;
+    border-radius: 10px;
+    font-size:20px;
+    font-weight: bold;
+    
+}
+
+input{
+    width: 50%;
+    background: transparent;
+    color: #fff;;
+    border: none;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    padding: 10px 0;
+}
+
+.login-button{
+    height: 35px;
+    width: 50%;
+    color: white;
+    margin-left: 0%;
+    padding: 2px;
+    text-align: center;
+    border-radius: 5px;
+    font-size:20px;
+    font-weight: bold;
+    border: 2px solid orange;
+    background: transparent;
+    transition: 0.3s ease;
+    display: inline-block;
+    cursor: pointer;
+}
+.login-button:active,
+.login-button:focus{
+   transform:scale(1.05) translateY(-3px);
+   box-shadow: 0 0 20px orange;
+   background: orange;
+   color: white;
+}
+
+.P-last{
+    margin-left: 35%;
+}
+
+.design{
+    color: orange;
+}
+
+.icons{
+    width: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: 20%;
+}
+
+.text-area{
+    height: 100px;
+    width: 100%;
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+
+}
+
+
+/* laptop Size */
+
+
+
+@media screen and (min-width:1020px) {
+
+.Body{
+        height: 760px;
+        width: 100%;
+        background-image: url(backgound2.png);
+        background-size: cover;
+}
+
+
+.header{
+            display: none;
+}
+.header2{
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 3vh;
+    gap: 50px;
+    padding: 2px;
+    
+}
+
+.logo{
+    font-size: 5vh;
+    color: orange;
+    margin-left: 0px;
+    font-weight: bolder;
+
+}
+.logo i{
+    color: white;
+}   
+
+.head{
+    text-decoration: none ;
+    color: white;
+}
+
+.int{
+    width: 350px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+    border-right: none;
+    color: white;
+    font-weight: bolder;
+}
+.int1{
+    height: 37.6px; 
+    width: 150px;
+    border: 1px solid white;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-left: none;
+    color:white;
+    background-color: #ec7f09;
+    margin-left: -10%;
+    cursor: pointer;
+}
+
+/* Body */
+
+.content{
+    margin-top: 4%;
+    margin-left: 5%;
+    
+}
+
+.heading{
+    font-size: 50px;
+}
+
+#heading{
+    font-size: 50px;
+}
+
+.p-1{
+    width: 40%;
+    margin-left: 0px;
+    
+}
+.joinButton{
+    height: 40px;
+    width: 15%;
+    background: transparent;
+    font-size: 20px;
+    border: 2px solid white;
+    display: inline-block;
+    transition: 1s ease;
+    cursor: pointer;
+}
+.joinButton:active,
+.joinButton:focus{
+   transform:scale(1.05) translateY(-3px);
+   box-shadow: 0 0 20px orange;
+   background: orange;
+   color: white;
+}
+
+.joinButton:hover{
+    border-color: red;
+    box-shadow: 0 0 20px red;
+}
+
+/* login form */
+
+.LoginForm{
+    height: 300px;
+    width: 70%;
+    background-color: transparent;
+    margin-left: 45%;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: -200px;
+}
+
+.login-title{
+    width: 30%;
+    background-color: rgb(255, 145, 0);
+    color: white;
+    margin: 10px auto;
+    padding: 8px;
+    text-align: center;
+    border-radius: 10px;
+    font-size:30px;
+    font-weight: bolder;
+    border: 2px solid white;
+    box-shadow: 0 0 20px white;
+    
+}
+
+input{
+    width: 40%;
+    background: transparent;
+    color: #fff;;
+    border: none;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    padding: 10px 0;
+    border: 2px solid white;
+    box-shadow:  white;
+}
+
+.login-button{
+    height:40px;
+    width: 30%;
+    color: white;
+    margin-left: 0%;
+    padding: 2px;
+    text-align: center;
+    border-radius: 5px;
+    border: 2px solid white;
+    box-shadow: 0 0 20px white;
+    font-size:20px;
+    font-weight: bold;
+    border: 2px solid white;
+    background: transparent;
+    transition: 0.3s ease;
+    display: inline-block;
+    cursor: pointer;
+}
+.login-button:active,
+.login-button:focus{
+   transform:scale(1.05) translateY(-3px);
+   box-shadow: 0 0 20px orange;
+   background: orange;
+   color: white;
+}
+
+.login-button:hover{
+    border-color: red;
+    box-shadow: 0 0 20px red;
+}
+
+.P-last{
+    margin-left: -8%;
+}
+
+.design{
+    color: orange;
+}
+
+.icons{
+    width: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: 25%;
+}
+
+.text-area{
+    height: 100px;
+    width: 100%;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    margin-left: 3%;
+}
+
+    
+}
+
